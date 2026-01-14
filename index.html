@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title> Türkischer Supermarkt </title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="header-center">
+    <h1 class="logo">Doğanay Supermarkt 🌙</h1>
+    <input class="search" id="searchInput" type="text" placeholder="Produkte suchen..." />
+  </div>
+
+  <div class="icons">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Frische Produkte aus der Türkei</h1>
+  <p>Halal Fleisch, Gemüse & internationale Spezialitäten</p>
+  <div class="contact-info">
+    <p>📧 info@doganay-supermarkt.de</p>
+    <p>📞 +49 176 12345678</p>
+  </div>
+</section>
+
+<section class="promo">
+  <h2> !!! Angebote der Woche !!! </h2>
+  <div class="products">
+
+    <div class="product" data-category="getraenke">
+      <h3>Coca-Cola 12-er Pack </h3>
+      <p>13,99€</p>
+      <button onclick="addToCart('Coca Cola 12-er Pack', 13.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="milch">
+      <h3>Pinar Käse 500g </h3>
+      <p>7,99€</p>
+      <button onclick="addToCart('Pinar Käse 500g', 7.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="fleisch">
+      <h3>Hähnchen pro Kilo </h3>
+      <p>4,99€ </p>
+      <button onclick="addToCart('Halal Hähnchen pro Kilo', 4.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="obstgemuese">
+      <h3>Tomaten pro Kilo </h3>
+      <p>1,99€</p>
+      <button onclick="addToCart('Tomaten pro Kilo', 1.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="fleisch">
+      <h3> Lammkotteletten pro Kilo </h3>
+      <p>8,99€</p>
+      <button onclick="addToCart('Lammkotteletten pro Kilo', 8.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="obstgemuese">
+      <h3>Spitzpaprika pro Kilo </h3>
+      <p>2,49€</p>
+      <button onclick="addToCart('Spitzpaprika pro Kilo', 4.99)">In den Warenkorb</button>
+    </div>
+
+    <div class="product" data-category="obstgemuese">
+      <h3>Medjoul Datteln aus Palästina pro Kilo </h3>
+      <p>11,99€</p>
+      <button onclick="addToCart('Medjoul Datteln pro Kilo', 4.99)">In den Warenkorb</button>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="cart-area">
+  <h2>🛒 Einkaufskorb</h2>
+
+  <ul id="cart-list"></ul>
+
+  <div id="cart-total">Zwischensumme: 0,00€</div>
+
+  <button id="clear-cart" class="clear-btn">Warenkorb leeren</button>
+</section>
+
+<section class="categories">
+  <h2>Unsere Kategorien</h2>
+
+  <div class="cat-grid">
+    <button class="cat-btn active" data-category="alle">⭐ Alle</button>
+    <button class="cat-btn" data-category="obstgemuese">🥬 Obst & Gemüse</button>
+    <button class="cat-btn" data-category="fleisch">🥩 Halal Fleisch</button>
+    <button class="cat-btn" data-category="milch">🧀 Milchprodukte</button>
+    <button class="cat-btn" data-category="backwaren">🥖 Backwaren</button>
+    <button class="cat-btn" data-category="feinkost">🥫 Feinkost</button>
+    <button class="cat-btn" data-category="getraenke">🥤 Getränke</button>
+  </div>
+
+  <!-- HIER erscheinen die Produkte nach Klick -->
+  <div class="category-products">
+    <h3 id="category-title">Alle Produkte</h3>
+    <div class="products" id="categoryProductGrid"></div>
+  </div>
+</section>
+
+
+
+<footer>
+  <p>© 2026 Türkischer Supermarkt – Alle Rechte vorbehalten</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
